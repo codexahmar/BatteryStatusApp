@@ -1,4 +1,4 @@
-# batterystatus
+# Battery Status App
 
 A new Flutter project.
 
